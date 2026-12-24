@@ -611,8 +611,8 @@ const P = {
         { view: [20, 10] },
         { part: "^cameraassem$", at: [0.5, 0.6, 0.5], view: [-25, 28], zoom: 0.6, focus: true } ] },
     steps: [
-      { x: 51, y: 35, tag: "Lift fan, 5 in prop, 135 mm duct", name: "Lift fan", head: "Tracing a lift shortfall to its source",
-        body: "When the craft wasn’t lifting as expected, I sized the system from first principles: about 164 Pa of cushion pressure, 500 CFM of airflow and 120 W of lift power. The original 1300KV motor ran only mildly warm, so it wasn’t underpowered. It couldn’t spin a 7 in prop fast enough." },
+      { x: 51, y: 35, tag: "Lift fan, 5 in prop, 135 mm duct", name: "Lift fan", head: "A fan just for lift",
+        body: "I gave the craft its own lift fan instead of splitting one fan’s air between the cushion and propulsion. With lift and thrust on separate motors, the cushion stays full whatever the thrusters are doing, so I can hold a hover and steer independently." },
       { x: 79, y: 31, tag: "4 thrusters, 90° apart", name: "Thrusters", head: "Thrust in every direction",
         body: "A hovercraft lifts clear of the water, so it isn’t penalized for facing any particular way. I kept the hull a symmetric disc and placed four thrusters at 90° around the rim, each firing tangentially, so the craft can translate in any direction and rotate in place." },
       { x: 50, y: 77, tag: "Bag skirt, 20D ripstop nylon", name: "Skirt", head: "Skirt design and fabrication",
